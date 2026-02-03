@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 NEXUS AI Directory
+#  NEXUS AI Directory
 
 ### *Discover the Future of Artificial Intelligence*
 
