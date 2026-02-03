@@ -1,0 +1,136 @@
+{
+    "categories": [
+        {
+            "id": "writing",
+            "name": "Writing & Content",
+            "slug": "writing",
+            "description": "AI tools for content creation, copywriting, and text generation",
+            "icon": "Pencil",
+            "color": "#8B5CF6"
+        },
+        {
+            "id": "coding",
+            "name": "Coding & Development",
+            "slug": "coding",
+            "description": "AI-powered tools for developers and programmers",
+            "icon": "Code",
+            "color": "#06B6D4"
+        },
+        {
+            "id": "image",
+            "name": "Image Generation",
+            "slug": "image-generation",
+            "description": "Create stunning images and art with AI",
+            "icon": "Image",
+            "color": "#F43F5E"
+        },
+        {
+            "id": "video",
+            "name": "Video & Animation",
+            "slug": "video",
+            "description": "AI tools for video creation, editing, and animation",
+            "icon": "Video",
+            "color": "#EF4444"
+        },
+        {
+            "id": "audio",
+            "name": "Audio & Music",
+            "slug": "audio",
+            "description": "AI-powered audio generation and music creation",
+            "icon": "Music",
+            "color": "#22C55E"
+        },
+        {
+            "id": "productivity",
+            "name": "Productivity",
+            "slug": "productivity",
+            "description": "AI assistants and tools to boost your workflow",
+            "icon": "Zap",
+            "color": "#F59E0B"
+        },
+        {
+            "id": "marketing",
+            "name": "Marketing & SEO",
+            "slug": "marketing",
+            "description": "AI tools for marketing, ads, and search optimization",
+            "icon": "TrendingUp",
+            "color": "#EC4899"
+        },
+        {
+            "id": "design",
+            "name": "Design & UI",
+            "slug": "design",
+            "description": "AI tools for designers and creative professionals",
+            "icon": "Palette",
+            "color": "#A855F7"
+        },
+        {
+            "id": "research",
+            "name": "Research & Analysis",
+            "slug": "research",
+            "description": "AI-powered research and data analysis tools",
+            "icon": "Search",
+            "color": "#3B82F6"
+        },
+        {
+            "id": "chatbot",
+            "name": "Chatbots & Assistants",
+            "slug": "chatbots",
+            "description": "Conversational AI and virtual assistants",
+            "icon": "MessageSquare",
+            "color": "#14B8A6"
+        }
+    ],
+    "useCases": [
+        {
+            "id": "free",
+            "name": "Free AI Tools",
+            "slug": "free-ai-tools"
+        },
+        {
+            "id": "writing-assistant",
+            "name": "Writing Assistants",
+            "slug": "writing-assistants"
+        },
+        {
+            "id": "code-generation",
+            "name": "Code Generation",
+            "slug": "code-generation"
+        },
+        {
+            "id": "image-creation",
+            "name": "Image Creation",
+            "slug": "image-creation"
+        },
+        {
+            "id": "video-editing",
+            "name": "Video Editing",
+            "slug": "video-editing"
+        },
+        {
+            "id": "social-media",
+            "name": "Social Media",
+            "slug": "social-media"
+        },
+        {
+            "id": "email-marketing",
+            "name": "Email Marketing",
+            "slug": "email-marketing"
+        },
+        {
+            "id": "data-analysis",
+            "name": "Data Analysis",
+            "slug": "data-analysis"
+        },
+        {
+            "id": "customer-support",
+            "name": "Customer Support",
+            "slug": "customer-support"
+        },
+        {
+            "id": "education",
+            "name": "Education & Learning",
+            "slug": "education"
+        }
+    ]
+}

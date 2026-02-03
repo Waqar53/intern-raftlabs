@@ -1,0 +1,1727 @@
+[
+    {
+        "id": "1",
+        "name": "ChatGPT",
+        "slug": "chatgpt",
+        "description": "Advanced AI chatbot for conversations, writing, and coding assistance",
+        "longDescription": "ChatGPT is OpenAI's revolutionary conversational AI that can help with writing, analysis, coding, math, and creative tasks. It understands context and can engage in natural dialogue.",
+        "category": "chatbot",
+        "pricing": "freemium",
+        "rating": 4.9,
+        "reviewsCount": 15420,
+        "website": "https://chat.openai.com",
+        "logo": "/logos/chatgpt.svg",
+        "features": [
+            "Natural conversations",
+            "Code generation",
+            "Content writing",
+            "Analysis",
+            "Multi-language support"
+        ],
+        "pros": [
+            "Highly versatile",
+            "Great for coding",
+            "Continuous improvements"
+        ],
+        "cons": [
+            "Can hallucinate",
+            "Knowledge cutoff"
+        ],
+        "launchDate": "2022-11-30",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "code-generation",
+            "customer-support"
+        ]
+    },
+    {
+        "id": "2",
+        "name": "Midjourney",
+        "slug": "midjourney",
+        "description": "Create stunning AI-generated artwork and images from text prompts",
+        "longDescription": "Midjourney is an AI art generator that creates beautiful, artistic images from text descriptions. Known for its distinctive aesthetic style and high-quality outputs.",
+        "category": "image",
+        "pricing": "paid",
+        "rating": 4.8,
+        "reviewsCount": 8932,
+        "website": "https://midjourney.com",
+        "logo": "/logos/midjourney.svg",
+        "features": [
+            "Text-to-image",
+            "Style variations",
+            "Upscaling",
+            "Image blending"
+        ],
+        "pros": [
+            "Stunning visuals",
+            "Unique style",
+            "Active community"
+        ],
+        "cons": [
+            "Discord-only",
+            "Paid only"
+        ],
+        "launchDate": "2022-07-12",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "3",
+        "name": "GitHub Copilot",
+        "slug": "github-copilot",
+        "description": "AI pair programmer that suggests code and entire functions in real-time",
+        "longDescription": "GitHub Copilot is an AI coding assistant that integrates directly into your IDE. It suggests code completions, entire functions, and helps you write code faster.",
+        "category": "coding",
+        "pricing": "paid",
+        "rating": 4.7,
+        "reviewsCount": 12450,
+        "website": "https://github.com/features/copilot",
+        "logo": "/logos/copilot.svg",
+        "features": [
+            "Code completion",
+            "Function generation",
+            "Multi-language",
+            "IDE integration"
+        ],
+        "pros": [
+            "Speeds up coding",
+            "Great suggestions",
+            "IDE integration"
+        ],
+        "cons": [
+            "Subscription required",
+            "Sometimes wrong code"
+        ],
+        "launchDate": "2021-06-29",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "code-generation"
+        ]
+    },
+    {
+        "id": "4",
+        "name": "Claude",
+        "slug": "claude",
+        "description": "Anthropic's helpful, harmless, and honest AI assistant",
+        "longDescription": "Claude is Anthropic's AI assistant designed to be helpful, harmless, and honest. It excels at analysis, writing, coding, and thoughtful conversations.",
+        "category": "chatbot",
+        "pricing": "freemium",
+        "rating": 4.8,
+        "reviewsCount": 7823,
+        "website": "https://claude.ai",
+        "logo": "/logos/claude.svg",
+        "features": [
+            "Long context",
+            "Document analysis",
+            "Coding help",
+            "Writing",
+            "Research"
+        ],
+        "pros": [
+            "Very capable",
+            "Handles long documents",
+            "Thoughtful responses"
+        ],
+        "cons": [
+            "Can be verbose",
+            "Limited availability"
+        ],
+        "launchDate": "2023-03-14",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "code-generation",
+            "data-analysis"
+        ]
+    },
+    {
+        "id": "5",
+        "name": "DALL-E 3",
+        "slug": "dall-e-3",
+        "description": "OpenAI's advanced image generation model with incredible detail",
+        "longDescription": "DALL-E 3 is OpenAI's latest image generation model integrated into ChatGPT. It creates highly detailed, accurate images from text descriptions.",
+        "category": "image",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 6543,
+        "website": "https://openai.com/dall-e-3",
+        "logo": "/logos/dalle.svg",
+        "features": [
+            "Text-to-image",
+            "Accurate text in images",
+            "ChatGPT integration",
+            "High resolution"
+        ],
+        "pros": [
+            "Great text rendering",
+            "Easy to use",
+            "ChatGPT integrated"
+        ],
+        "cons": [
+            "Usage limits",
+            "Can refuse requests"
+        ],
+        "launchDate": "2023-10-03",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "6",
+        "name": "Jasper",
+        "slug": "jasper",
+        "description": "AI content platform for marketing teams and enterprises",
+        "longDescription": "Jasper is an enterprise AI content platform that helps marketing teams create on-brand content at scale across all channels.",
+        "category": "writing",
+        "pricing": "paid",
+        "rating": 4.5,
+        "reviewsCount": 4521,
+        "website": "https://jasper.ai",
+        "logo": "/logos/jasper.svg",
+        "features": [
+            "Brand voice",
+            "Templates",
+            "Team collaboration",
+            "Content generation"
+        ],
+        "pros": [
+            "Enterprise ready",
+            "Brand consistency",
+            "Many templates"
+        ],
+        "cons": [
+            "Expensive",
+            "Learning curve"
+        ],
+        "launchDate": "2021-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "social-media",
+            "email-marketing"
+        ]
+    },
+    {
+        "id": "7",
+        "name": "Runway",
+        "slug": "runway",
+        "description": "AI-powered creative tools for video editing and generation",
+        "longDescription": "Runway provides cutting-edge AI tools for video creation, including text-to-video, video editing, and visual effects powered by machine learning.",
+        "category": "video",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 3892,
+        "website": "https://runway.ml",
+        "logo": "/logos/runway.svg",
+        "features": [
+            "Gen-2 video",
+            "Green screen",
+            "Motion tracking",
+            "Image generation"
+        ],
+        "pros": [
+            "Innovative features",
+            "Professional quality",
+            "Regular updates"
+        ],
+        "cons": [
+            "Can be slow",
+            "Credits system"
+        ],
+        "launchDate": "2018-01-01",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "video-editing",
+            "image-creation"
+        ]
+    },
+    {
+        "id": "8",
+        "name": "Notion AI",
+        "slug": "notion-ai",
+        "description": "AI assistant integrated into Notion for writing and productivity",
+        "longDescription": "Notion AI is seamlessly integrated into the Notion workspace, helping you write, brainstorm, edit, summarize, and organize information.",
+        "category": "productivity",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 5234,
+        "website": "https://notion.so/product/ai",
+        "logo": "/logos/notion.svg",
+        "features": [
+            "Writing assistance",
+            "Summarization",
+            "Translation",
+            "Brainstorming"
+        ],
+        "pros": [
+            "Seamless integration",
+            "Context aware",
+            "Easy to use"
+        ],
+        "cons": [
+            "Requires Notion",
+            "Add-on cost"
+        ],
+        "launchDate": "2023-02-22",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "data-analysis"
+        ]
+    },
+    {
+        "id": "9",
+        "name": "Grammarly",
+        "slug": "grammarly",
+        "description": "AI-powered writing assistant for grammar, clarity, and style",
+        "longDescription": "Grammarly uses AI to help you write mistake-free, clear, and impactful content across all your apps and websites.",
+        "category": "writing",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 18932,
+        "website": "https://grammarly.com",
+        "logo": "/logos/grammarly.svg",
+        "features": [
+            "Grammar check",
+            "Tone detection",
+            "Clarity suggestions",
+            "Plagiarism check"
+        ],
+        "pros": [
+            "Works everywhere",
+            "Accurate",
+            "Free tier"
+        ],
+        "cons": [
+            "Premium for full features",
+            "Can be intrusive"
+        ],
+        "launchDate": "2009-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant"
+        ]
+    },
+    {
+        "id": "10",
+        "name": "Canva AI",
+        "slug": "canva-ai",
+        "description": "AI-powered design tools within Canva for creating stunning visuals",
+        "longDescription": "Canva AI includes Magic Write, Magic Design, and image generation tools that help anyone create professional designs quickly.",
+        "category": "design",
+        "pricing": "freemium",
+        "rating": 4.8,
+        "reviewsCount": 12450,
+        "website": "https://canva.com",
+        "logo": "/logos/canva.svg",
+        "features": [
+            "Magic Design",
+            "Text-to-image",
+            "Background remover",
+            "Magic Write"
+        ],
+        "pros": [
+            "Easy to use",
+            "All-in-one",
+            "Great templates"
+        ],
+        "cons": [
+            "Watermarks on free",
+            "Limited customization"
+        ],
+        "launchDate": "2023-03-01",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "image-creation",
+            "social-media"
+        ]
+    },
+    {
+        "id": "11",
+        "name": "Perplexity",
+        "slug": "perplexity",
+        "description": "AI-powered search engine that provides cited, accurate answers",
+        "longDescription": "Perplexity is an AI search engine that combines the power of LLMs with real-time web search to provide accurate, sourced answers to your questions.",
+        "category": "research",
+        "pricing": "freemium",
+        "rating": 4.8,
+        "reviewsCount": 6789,
+        "website": "https://perplexity.ai",
+        "logo": "/logos/perplexity.svg",
+        "features": [
+            "Cited answers",
+            "Real-time search",
+            "Follow-up questions",
+            "Pro Search"
+        ],
+        "pros": [
+            "Accurate sources",
+            "Fast",
+            "Great for research"
+        ],
+        "cons": [
+            "Pro features limited",
+            "Can miss context"
+        ],
+        "launchDate": "2022-12-01",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "data-analysis",
+            "education"
+        ]
+    },
+    {
+        "id": "12",
+        "name": "Suno",
+        "slug": "suno",
+        "description": "Create original songs with AI-generated music and vocals",
+        "longDescription": "Suno lets anyone create full songs with vocals, lyrics, and music using just a text prompt. No musical experience required.",
+        "category": "audio",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 4532,
+        "website": "https://suno.ai",
+        "logo": "/logos/suno.svg",
+        "features": [
+            "Full song generation",
+            "Custom lyrics",
+            "Multiple genres",
+            "Voice cloning"
+        ],
+        "pros": [
+            "Amazing quality",
+            "Easy to use",
+            "Free tier"
+        ],
+        "cons": [
+            "Copyright concerns",
+            "Limited control"
+        ],
+        "launchDate": "2023-09-01",
+        "isFeatured": true,
+        "isNew": true,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "13",
+        "name": "Copy.ai",
+        "slug": "copy-ai",
+        "description": "AI-powered copywriting tool for marketing content",
+        "longDescription": "Copy.ai uses AI to help marketers create compelling copy for ads, emails, social media, and more in seconds.",
+        "category": "marketing",
+        "pricing": "freemium",
+        "rating": 4.4,
+        "reviewsCount": 3421,
+        "website": "https://copy.ai",
+        "logo": "/logos/copyai.svg",
+        "features": [
+            "Ad copy",
+            "Email templates",
+            "Product descriptions",
+            "Social posts"
+        ],
+        "pros": [
+            "Many templates",
+            "Fast generation",
+            "Free plan"
+        ],
+        "cons": [
+            "Generic outputs sometimes",
+            "Limited free tier"
+        ],
+        "launchDate": "2020-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "social-media",
+            "email-marketing"
+        ]
+    },
+    {
+        "id": "14",
+        "name": "ElevenLabs",
+        "slug": "elevenlabs",
+        "description": "Realistic AI voice generation and text-to-speech platform",
+        "longDescription": "ElevenLabs creates the most realistic AI voices for text-to-speech, voice cloning, and audio content creation.",
+        "category": "audio",
+        "pricing": "freemium",
+        "rating": 4.8,
+        "reviewsCount": 5678,
+        "website": "https://elevenlabs.io",
+        "logo": "/logos/elevenlabs.svg",
+        "features": [
+            "Voice cloning",
+            "Text-to-speech",
+            "Voice library",
+            "API access"
+        ],
+        "pros": [
+            "Most realistic voices",
+            "Easy cloning",
+            "Many languages"
+        ],
+        "cons": [
+            "Expensive for volume",
+            "Ethical concerns"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "15",
+        "name": "Cursor",
+        "slug": "cursor",
+        "description": "AI-first code editor built for pair programming with AI",
+        "longDescription": "Cursor is a code editor designed from the ground up for AI-assisted development, featuring chat, code generation, and intelligent editing.",
+        "category": "coding",
+        "pricing": "freemium",
+        "rating": 4.9,
+        "reviewsCount": 4892,
+        "website": "https://cursor.sh",
+        "logo": "/logos/cursor.svg",
+        "features": [
+            "AI chat",
+            "Code generation",
+            "Codebase understanding",
+            "Multi-file editing"
+        ],
+        "pros": [
+            "Purpose-built for AI",
+            "Fast",
+            "Great UX"
+        ],
+        "cons": [
+            "New product",
+            "VS Code fork"
+        ],
+        "launchDate": "2023-01-01",
+        "isFeatured": true,
+        "isNew": true,
+        "useCases": [
+            "code-generation"
+        ]
+    },
+    {
+        "id": "16",
+        "name": "Stable Diffusion",
+        "slug": "stable-diffusion",
+        "description": "Open-source AI image generation model for local or cloud use",
+        "longDescription": "Stable Diffusion is an open-source image generation model that can run locally or in the cloud, offering flexibility and customization.",
+        "category": "image",
+        "pricing": "free",
+        "rating": 4.6,
+        "reviewsCount": 8934,
+        "website": "https://stability.ai",
+        "logo": "/logos/stability.svg",
+        "features": [
+            "Open source",
+            "Local running",
+            "LoRA support",
+            "Controlnet"
+        ],
+        "pros": [
+            "Free and open",
+            "Highly customizable",
+            "Run locally"
+        ],
+        "cons": [
+            "Technical setup",
+            "Hardware intensive"
+        ],
+        "launchDate": "2022-08-22",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "17",
+        "name": "Synthesia",
+        "slug": "synthesia",
+        "description": "Create AI videos with virtual presenters and avatars",
+        "longDescription": "Synthesia enables the creation of professional videos using AI avatars, eliminating the need for cameras, studios, or actors.",
+        "category": "video",
+        "pricing": "paid",
+        "rating": 4.5,
+        "reviewsCount": 2341,
+        "website": "https://synthesia.io",
+        "logo": "/logos/synthesia.svg",
+        "features": [
+            "AI avatars",
+            "Multi-language",
+            "Custom avatars",
+            "Templates"
+        ],
+        "pros": [
+            "Professional quality",
+            "Many avatars",
+            "Easy to use"
+        ],
+        "cons": [
+            "Expensive",
+            "Uncanny valley"
+        ],
+        "launchDate": "2017-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing",
+            "education"
+        ]
+    },
+    {
+        "id": "18",
+        "name": "Otter.ai",
+        "slug": "otter-ai",
+        "description": "AI meeting transcription and note-taking assistant",
+        "longDescription": "Otter.ai automatically transcribes meetings, generates summaries, and helps teams capture and share important information.",
+        "category": "productivity",
+        "pricing": "freemium",
+        "rating": 4.5,
+        "reviewsCount": 6789,
+        "website": "https://otter.ai",
+        "logo": "/logos/otter.svg",
+        "features": [
+            "Live transcription",
+            "Meeting summaries",
+            "Speaker identification",
+            "Integrations"
+        ],
+        "pros": [
+            "Accurate transcription",
+            "Real-time",
+            "Great summaries"
+        ],
+        "cons": [
+            "English focused",
+            "Limited free tier"
+        ],
+        "launchDate": "2016-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "data-analysis"
+        ]
+    },
+    {
+        "id": "19",
+        "name": "Writesonic",
+        "slug": "writesonic",
+        "description": "AI writing platform for articles, ads, and marketing content",
+        "longDescription": "Writesonic is an AI content platform that helps create SEO-optimized articles, ads, product descriptions, and more.",
+        "category": "writing",
+        "pricing": "freemium",
+        "rating": 4.4,
+        "reviewsCount": 3456,
+        "website": "https://writesonic.com",
+        "logo": "/logos/writesonic.svg",
+        "features": [
+            "Article writer",
+            "Ad generator",
+            "SEO optimization",
+            "Chatsonic"
+        ],
+        "pros": [
+            "SEO focused",
+            "Many tools",
+            "Good quality"
+        ],
+        "cons": [
+            "Credit system",
+            "Variable quality"
+        ],
+        "launchDate": "2021-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "social-media"
+        ]
+    },
+    {
+        "id": "20",
+        "name": "Figma AI",
+        "slug": "figma-ai",
+        "description": "AI-powered design features integrated into Figma",
+        "longDescription": "Figma AI brings intelligent features to the design workflow, including auto-layout suggestions, content generation, and design assistance.",
+        "category": "design",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 4532,
+        "website": "https://figma.com",
+        "logo": "/logos/figma.svg",
+        "features": [
+            "Auto-layout",
+            "Content generation",
+            "Design suggestions",
+            "Prototyping"
+        ],
+        "pros": [
+            "Seamless integration",
+            "Speeds up work",
+            "Context aware"
+        ],
+        "cons": [
+            "Limited features",
+            "Figma subscription needed"
+        ],
+        "launchDate": "2024-01-01",
+        "isFeatured": false,
+        "isNew": true,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "21",
+        "name": "Gemini",
+        "slug": "gemini",
+        "description": "Google's multimodal AI assistant for various tasks",
+        "longDescription": "Gemini is Google's advanced AI model that can understand and generate text, images, code, and more across multiple modalities.",
+        "category": "chatbot",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 8765,
+        "website": "https://gemini.google.com",
+        "logo": "/logos/gemini.svg",
+        "features": [
+            "Multimodal",
+            "Google integration",
+            "Code generation",
+            "Image understanding"
+        ],
+        "pros": [
+            "Google ecosystem",
+            "Multimodal",
+            "Free tier"
+        ],
+        "cons": [
+            "Less coding focus",
+            "Sometimes hallucates"
+        ],
+        "launchDate": "2023-12-06",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant",
+            "code-generation",
+            "data-analysis"
+        ]
+    },
+    {
+        "id": "22",
+        "name": "Descript",
+        "slug": "descript",
+        "description": "AI-powered audio and video editing with transcription",
+        "longDescription": "Descript revolutionizes video and podcast editing by letting you edit media by editing text transcripts, plus AI voice and video tools.",
+        "category": "video",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 4321,
+        "website": "https://descript.com",
+        "logo": "/logos/descript.svg",
+        "features": [
+            "Text-based editing",
+            "Overdub voice",
+            "Screen recording",
+            "Transcription"
+        ],
+        "pros": [
+            "Innovative editing",
+            "AI voice cloning",
+            "Easy to learn"
+        ],
+        "cons": [
+            "Can be glitchy",
+            "Expensive for teams"
+        ],
+        "launchDate": "2017-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "23",
+        "name": "Zapier AI",
+        "slug": "zapier-ai",
+        "description": "AI-powered automation for connecting apps and workflows",
+        "longDescription": "Zapier AI adds intelligent automation capabilities, helping create workflows with natural language and AI-powered actions.",
+        "category": "productivity",
+        "pricing": "freemium",
+        "rating": 4.5,
+        "reviewsCount": 5678,
+        "website": "https://zapier.com",
+        "logo": "/logos/zapier.svg",
+        "features": [
+            "Natural language automation",
+            "AI actions",
+            "5000+ app integrations",
+            "Chatbots"
+        ],
+        "pros": [
+            "Huge app library",
+            "AI workflow creation",
+            "No-code"
+        ],
+        "cons": [
+            "Can get expensive",
+            "Learning curve"
+        ],
+        "launchDate": "2023-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "customer-support"
+        ]
+    },
+    {
+        "id": "24",
+        "name": "Loom AI",
+        "slug": "loom-ai",
+        "description": "AI features for video messaging and documentation",
+        "longDescription": "Loom AI enhances async video communication with automatic titles, summaries, chapters, and transcription for all your recordings.",
+        "category": "productivity",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 3456,
+        "website": "https://loom.com",
+        "logo": "/logos/loom.svg",
+        "features": [
+            "Auto summaries",
+            "Transcription",
+            "Chapters",
+            "Filler word removal"
+        ],
+        "pros": [
+            "Saves time",
+            "Great summaries",
+            "Easy sharing"
+        ],
+        "cons": [
+            "Loom subscription needed",
+            "Basic AI features"
+        ],
+        "launchDate": "2023-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "25",
+        "name": "Murf",
+        "slug": "murf",
+        "description": "Professional AI voice generation for various use cases",
+        "longDescription": "Murf provides studio-quality AI voices for voiceovers, e-learning, presentations, and more with extensive customization options.",
+        "category": "audio",
+        "pricing": "freemium",
+        "rating": 4.5,
+        "reviewsCount": 2345,
+        "website": "https://murf.ai",
+        "logo": "/logos/murf.svg",
+        "features": [
+            "120+ voices",
+            "Voice cloning",
+            "Pitch control",
+            "Video creation"
+        ],
+        "pros": [
+            "Many voices",
+            "Good customization",
+            "Clean interface"
+        ],
+        "cons": [
+            "Limited free tier",
+            "Some voices robotic"
+        ],
+        "launchDate": "2020-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "26",
+        "name": "Semrush AI",
+        "slug": "semrush-ai",
+        "description": "AI-powered SEO and content marketing tools",
+        "longDescription": "Semrush AI enhances the SEO platform with AI writing assistance, content optimization, and intelligent marketing insights.",
+        "category": "marketing",
+        "pricing": "paid",
+        "rating": 4.6,
+        "reviewsCount": 4567,
+        "website": "https://semrush.com",
+        "logo": "/logos/semrush.svg",
+        "features": [
+            "SEO AI",
+            "Content optimization",
+            "Keyword research",
+            "Competitor analysis"
+        ],
+        "pros": [
+            "Comprehensive SEO",
+            "Great AI writing",
+            "Data-driven"
+        ],
+        "cons": [
+            "Expensive",
+            "Overwhelming features"
+        ],
+        "launchDate": "2023-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "social-media",
+            "email-marketing"
+        ]
+    },
+    {
+        "id": "27",
+        "name": "Krea AI",
+        "slug": "krea-ai",
+        "description": "Real-time AI image generation and design tool",
+        "longDescription": "Krea AI offers real-time image generation that updates as you draw or modify, plus upscaling and enhancement features.",
+        "category": "image",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 3456,
+        "website": "https://krea.ai",
+        "logo": "/logos/krea.svg",
+        "features": [
+            "Real-time generation",
+            "Upscaling",
+            "Pattern creation",
+            "Live canvas"
+        ],
+        "pros": [
+            "Instant feedback",
+            "Unique approach",
+            "Fun to use"
+        ],
+        "cons": [
+            "Limited styles",
+            "New platform"
+        ],
+        "launchDate": "2023-06-01",
+        "isFeatured": true,
+        "isNew": true,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "28",
+        "name": "Gamma",
+        "slug": "gamma",
+        "description": "AI-powered presentation and document creation",
+        "longDescription": "Gamma uses AI to create beautiful presentations, documents, and webpages in seconds. Just describe what you need.",
+        "category": "productivity",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 4567,
+        "website": "https://gamma.app",
+        "logo": "/logos/gamma.svg",
+        "features": [
+            "Instant presentations",
+            "Auto-design",
+            "Web publishing",
+            "Templates"
+        ],
+        "pros": [
+            "Beautiful output",
+            "Very fast",
+            "Easy to use"
+        ],
+        "cons": [
+            "Limited export",
+            "Less customization"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "education"
+        ]
+    },
+    {
+        "id": "29",
+        "name": "Replit AI",
+        "slug": "replit-ai",
+        "description": "AI coding assistant integrated into Replit's cloud IDE",
+        "longDescription": "Replit AI brings powerful coding assistance to the browser-based IDE, including code completion, generation, and debugging.",
+        "category": "coding",
+        "pricing": "freemium",
+        "rating": 4.5,
+        "reviewsCount": 5678,
+        "website": "https://replit.com",
+        "logo": "/logos/replit.svg",
+        "features": [
+            "Code completion",
+            "Ghostwriter",
+            "Debugging",
+            "Cloud IDE"
+        ],
+        "pros": [
+            "Browser-based",
+            "Great for learning",
+            "Deployment included"
+        ],
+        "cons": [
+            "Performance varies",
+            "Premium for full AI"
+        ],
+        "launchDate": "2023-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "code-generation",
+            "education"
+        ]
+    },
+    {
+        "id": "30",
+        "name": "Leonardo.ai",
+        "slug": "leonardo-ai",
+        "description": "AI image generation platform for game assets and art",
+        "longDescription": "Leonardo.ai specializes in generating game assets, concept art, and creative images with fine-tuned models and training capabilities.",
+        "category": "image",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 5432,
+        "website": "https://leonardo.ai",
+        "logo": "/logos/leonardo.svg",
+        "features": [
+            "Game assets",
+            "Custom models",
+            "Realtime canvas",
+            "Image guidance"
+        ],
+        "pros": [
+            "Great for games",
+            "Model training",
+            "Good free tier"
+        ],
+        "cons": [
+            "Learning curve",
+            "Inconsistent quality"
+        ],
+        "launchDate": "2022-12-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "31",
+        "name": "Wordtune",
+        "slug": "wordtune",
+        "description": "AI writing companion that helps rewrite and improve text",
+        "longDescription": "Wordtune helps you express yourself better by offering AI-powered rewriting suggestions to improve clarity, tone, and impact.",
+        "category": "writing",
+        "pricing": "freemium",
+        "rating": 4.4,
+        "reviewsCount": 3210,
+        "website": "https://wordtune.com",
+        "logo": "/logos/wordtune.svg",
+        "features": [
+            "Sentence rewriting",
+            "Tone adjustment",
+            "Summarization",
+            "Browser extension"
+        ],
+        "pros": [
+            "Multiple suggestions",
+            "Tone control",
+            "Easy to use"
+        ],
+        "cons": [
+            "Limited free usage",
+            "English only"
+        ],
+        "launchDate": "2020-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant"
+        ]
+    },
+    {
+        "id": "32",
+        "name": "Heygen",
+        "slug": "heygen",
+        "description": "Create AI videos with customizable avatars and voices",
+        "longDescription": "Heygen enables creation of professional AI videos with realistic avatars, voice cloning, and multi-language support.",
+        "category": "video",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 3456,
+        "website": "https://heygen.com",
+        "logo": "/logos/heygen.svg",
+        "features": [
+            "AI avatars",
+            "Voice cloning",
+            "100+ languages",
+            "Custom avatars"
+        ],
+        "pros": [
+            "Realistic avatars",
+            "Many languages",
+            "Custom cloning"
+        ],
+        "cons": [
+            "Expensive for volume",
+            "Processing time"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing",
+            "education"
+        ]
+    },
+    {
+        "id": "33",
+        "name": "Anthropic Console",
+        "slug": "anthropic-console",
+        "description": "Developer platform for building with Claude API",
+        "longDescription": "The Anthropic Console provides developers access to Claude models via API, with tools for testing, debugging, and deploying AI applications.",
+        "category": "coding",
+        "pricing": "paid",
+        "rating": 4.7,
+        "reviewsCount": 2345,
+        "website": "https://console.anthropic.com",
+        "logo": "/logos/anthropic.svg",
+        "features": [
+            "Claude API",
+            "Workbench",
+            "Usage analytics",
+            "Model selection"
+        ],
+        "pros": [
+            "Powerful models",
+            "Good documentation",
+            "Flexible"
+        ],
+        "cons": [
+            "Pay per use",
+            "Rate limits"
+        ],
+        "launchDate": "2023-03-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "code-generation"
+        ]
+    },
+    {
+        "id": "34",
+        "name": "Pika",
+        "slug": "pika",
+        "description": "AI video generation and editing with text prompts",
+        "longDescription": "Pika creates and edits videos using AI, allowing text-to-video generation, image-to-video conversion, and creative editing.",
+        "category": "video",
+        "pricing": "freemium",
+        "rating": 4.5,
+        "reviewsCount": 4321,
+        "website": "https://pika.art",
+        "logo": "/logos/pika.svg",
+        "features": [
+            "Text-to-video",
+            "Image-to-video",
+            "Video editing",
+            "Lip sync"
+        ],
+        "pros": [
+            "Easy to use",
+            "Creative options",
+            "Good quality"
+        ],
+        "cons": [
+            "Short clips",
+            "Processing time"
+        ],
+        "launchDate": "2023-06-01",
+        "isFeatured": true,
+        "isNew": true,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "35",
+        "name": "Recraft",
+        "slug": "recraft",
+        "description": "AI vector and raster image generation with style control",
+        "longDescription": "Recraft generates high-quality vector and raster images with exceptional style consistency and professional design aesthetics.",
+        "category": "design",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 2345,
+        "website": "https://recraft.ai",
+        "logo": "/logos/recraft.svg",
+        "features": [
+            "Vector generation",
+            "Style consistency",
+            "Brand colors",
+            "Export formats"
+        ],
+        "pros": [
+            "True vectors",
+            "Consistent style",
+            "Professional output"
+        ],
+        "cons": [
+            "Limited free tier",
+            "Learning curve"
+        ],
+        "launchDate": "2023-01-01",
+        "isFeatured": false,
+        "isNew": true,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "36",
+        "name": "Phind",
+        "slug": "phind",
+        "description": "AI search engine optimized for developers and coding",
+        "longDescription": "Phind is an AI search engine designed specifically for developers, providing instant answers with code examples and technical explanations.",
+        "category": "research",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 4567,
+        "website": "https://phind.com",
+        "logo": "/logos/phind.svg",
+        "features": [
+            "Developer focus",
+            "Code examples",
+            "Web search",
+            "Follow-ups"
+        ],
+        "pros": [
+            "Great for coding",
+            "Fast answers",
+            "Code focused"
+        ],
+        "cons": [
+            "Dev focus only",
+            "Sometimes outdated"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "code-generation",
+            "education"
+        ]
+    },
+    {
+        "id": "37",
+        "name": "Pictory",
+        "slug": "pictory",
+        "description": "AI video creation from text scripts and articles",
+        "longDescription": "Pictory transforms long-form text content into engaging videos with AI, perfect for content repurposing and social media.",
+        "category": "video",
+        "pricing": "paid",
+        "rating": 4.3,
+        "reviewsCount": 2134,
+        "website": "https://pictory.ai",
+        "logo": "/logos/pictory.svg",
+        "features": [
+            "Text-to-video",
+            "Auto-captions",
+            "Stock media",
+            "Brand customization"
+        ],
+        "pros": [
+            "Easy content repurposing",
+            "Good for marketing",
+            "Fast"
+        ],
+        "cons": [
+            "Template dependent",
+            "Generic feel"
+        ],
+        "launchDate": "2020-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing",
+            "social-media"
+        ]
+    },
+    {
+        "id": "38",
+        "name": "Surfer SEO",
+        "slug": "surfer-seo",
+        "description": "AI-powered content optimization for search engines",
+        "longDescription": "Surfer SEO uses AI to analyze and optimize content for better search engine rankings with data-driven recommendations.",
+        "category": "marketing",
+        "pricing": "paid",
+        "rating": 4.5,
+        "reviewsCount": 3456,
+        "website": "https://surferseo.com",
+        "logo": "/logos/surfer.svg",
+        "features": [
+            "Content editor",
+            "SERP analyzer",
+            "AI writing",
+            "Audit tool"
+        ],
+        "pros": [
+            "Data-driven",
+            "Clear recommendations",
+            "Integrations"
+        ],
+        "cons": [
+            "Learning curve",
+            "Expensive"
+        ],
+        "launchDate": "2017-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant"
+        ]
+    },
+    {
+        "id": "39",
+        "name": "Riverside",
+        "slug": "riverside",
+        "description": "AI-enhanced podcast and video recording platform",
+        "longDescription": "Riverside offers studio-quality remote recording with AI transcription, editing, and enhancement features for creators.",
+        "category": "audio",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 2345,
+        "website": "https://riverside.fm",
+        "logo": "/logos/riverside.svg",
+        "features": [
+            "HD recording",
+            "AI transcription",
+            "Magic clips",
+            "Multi-track"
+        ],
+        "pros": [
+            "Great quality",
+            "AI editing",
+            "Easy to use"
+        ],
+        "cons": [
+            "Internet dependent",
+            "Storage limits"
+        ],
+        "launchDate": "2020-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "40",
+        "name": "Typeface",
+        "slug": "typeface",
+        "description": "Enterprise generative AI for on-brand content",
+        "longDescription": "Typeface is an enterprise AI content platform that learns your brand and generates on-brand content across all channels.",
+        "category": "marketing",
+        "pricing": "paid",
+        "rating": 4.5,
+        "reviewsCount": 1234,
+        "website": "https://typeface.ai",
+        "logo": "/logos/typeface.svg",
+        "features": [
+            "Brand AI",
+            "Multi-channel",
+            "Enterprise security",
+            "Workflows"
+        ],
+        "pros": [
+            "Brand consistent",
+            "Enterprise ready",
+            "Secure"
+        ],
+        "cons": [
+            "Enterprise pricing",
+            "Setup required"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "social-media",
+            "email-marketing"
+        ]
+    },
+    {
+        "id": "41",
+        "name": "Codeium",
+        "slug": "codeium",
+        "description": "Free AI code completion and chat for developers",
+        "longDescription": "Codeium provides free AI code completion, chat, and search capabilities that work in any IDE with support for 70+ languages.",
+        "category": "coding",
+        "pricing": "free",
+        "rating": 4.6,
+        "reviewsCount": 6789,
+        "website": "https://codeium.com",
+        "logo": "/logos/codeium.svg",
+        "features": [
+            "Free forever",
+            "70+ languages",
+            "All IDEs",
+            "AI chat"
+        ],
+        "pros": [
+            "Completely free",
+            "Fast",
+            "Wide support"
+        ],
+        "cons": [
+            "Less accurate than Copilot",
+            "Fewer features"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": true,
+        "isNew": false,
+        "useCases": [
+            "code-generation"
+        ]
+    },
+    {
+        "id": "42",
+        "name": "Ideogram",
+        "slug": "ideogram",
+        "description": "AI image generation with exceptional text rendering",
+        "longDescription": "Ideogram specializes in AI image generation with industry-leading text rendering capabilities and diverse artistic styles.",
+        "category": "image",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 4567,
+        "website": "https://ideogram.ai",
+        "logo": "/logos/ideogram.svg",
+        "features": [
+            "Text in images",
+            "Various styles",
+            "Free tier",
+            "High resolution"
+        ],
+        "pros": [
+            "Best text rendering",
+            "Good free tier",
+            "Creative styles"
+        ],
+        "cons": [
+            "Inconsistent quality",
+            "Limited control"
+        ],
+        "launchDate": "2023-08-01",
+        "isFeatured": true,
+        "isNew": true,
+        "useCases": [
+            "image-creation"
+        ]
+    },
+    {
+        "id": "43",
+        "name": "Beautiful.ai",
+        "slug": "beautiful-ai",
+        "description": "AI-powered presentation design and creation",
+        "longDescription": "Beautiful.ai uses AI to automatically format and design presentations as you create them, ensuring professional results.",
+        "category": "design",
+        "pricing": "freemium",
+        "rating": 4.4,
+        "reviewsCount": 3456,
+        "website": "https://beautiful.ai",
+        "logo": "/logos/beautifulai.svg",
+        "features": [
+            "Smart templates",
+            "Auto-formatting",
+            "Team collaboration",
+            "Design AI"
+        ],
+        "pros": [
+            "Always looks good",
+            "Easy to use",
+            "Time saving"
+        ],
+        "cons": [
+            "Less customization",
+            "Template dependent"
+        ],
+        "launchDate": "2018-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "education"
+        ]
+    },
+    {
+        "id": "44",
+        "name": "Deepgram",
+        "slug": "deepgram",
+        "description": "Speech-to-text API with industry-leading accuracy",
+        "longDescription": "Deepgram provides fast, accurate speech recognition API for developers with features like speaker diarization and custom training.",
+        "category": "audio",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 2345,
+        "website": "https://deepgram.com",
+        "logo": "/logos/deepgram.svg",
+        "features": [
+            "Streaming transcription",
+            "Custom models",
+            "Speaker ID",
+            "30+ languages"
+        ],
+        "pros": [
+            "Very accurate",
+            "Fast processing",
+            "Developer friendly"
+        ],
+        "cons": [
+            "Technical to implement",
+            "Usage based pricing"
+        ],
+        "launchDate": "2015-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "customer-support"
+        ]
+    },
+    {
+        "id": "45",
+        "name": "Tome",
+        "slug": "tome",
+        "description": "AI-powered storytelling and presentation platform",
+        "longDescription": "Tome uses AI to help create compelling presentations and documents that combine text, images, and interactive elements.",
+        "category": "productivity",
+        "pricing": "freemium",
+        "rating": 4.5,
+        "reviewsCount": 4567,
+        "website": "https://tome.app",
+        "logo": "/logos/tome.svg",
+        "features": [
+            "AI generation",
+            "Live embeds",
+            "Analytics",
+            "Templates"
+        ],
+        "pros": [
+            "Modern format",
+            "AI-native",
+            "Shareable links"
+        ],
+        "cons": [
+            "Different from PPT",
+            "Learning curve"
+        ],
+        "launchDate": "2022-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "education"
+        ]
+    },
+    {
+        "id": "46",
+        "name": "Fliki",
+        "slug": "fliki",
+        "description": "Text-to-video and text-to-speech creation platform",
+        "longDescription": "Fliki converts text into videos with AI voices, stock media, and customization options for content creators.",
+        "category": "video",
+        "pricing": "freemium",
+        "rating": 4.4,
+        "reviewsCount": 2345,
+        "website": "https://fliki.ai",
+        "logo": "/logos/fliki.svg",
+        "features": [
+            "Text-to-video",
+            "Voice cloning",
+            "75+ languages",
+            "Stock media"
+        ],
+        "pros": [
+            "Easy to use",
+            "Many languages",
+            "Good voices"
+        ],
+        "cons": [
+            "Watermark on free",
+            "Limited customization"
+        ],
+        "launchDate": "2021-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "video-editing"
+        ]
+    },
+    {
+        "id": "47",
+        "name": "PhotoRoom",
+        "slug": "photoroom",
+        "description": "AI-powered photo editing for e-commerce and social",
+        "longDescription": "PhotoRoom uses AI to remove backgrounds, create product photos, and design visual content for e-commerce and marketing.",
+        "category": "image",
+        "pricing": "freemium",
+        "rating": 4.7,
+        "reviewsCount": 8765,
+        "website": "https://photoroom.com",
+        "logo": "/logos/photoroom.svg",
+        "features": [
+            "Background removal",
+            "AI shadows",
+            "Batch editing",
+            "Templates"
+        ],
+        "pros": [
+            "Excellent results",
+            "Fast",
+            "E-commerce focused"
+        ],
+        "cons": [
+            "Watermark on free",
+            "Limited advanced editing"
+        ],
+        "launchDate": "2019-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "image-creation",
+            "social-media"
+        ]
+    },
+    {
+        "id": "48",
+        "name": "Tabnine",
+        "slug": "tabnine",
+        "description": "AI code completion with privacy focus",
+        "longDescription": "Tabnine offers AI code completion that can run locally or in the cloud, with a focus on privacy and enterprise security.",
+        "category": "coding",
+        "pricing": "freemium",
+        "rating": 4.4,
+        "reviewsCount": 5678,
+        "website": "https://tabnine.com",
+        "logo": "/logos/tabnine.svg",
+        "features": [
+            "Local AI option",
+            "Private code",
+            "Team learning",
+            "All IDEs"
+        ],
+        "pros": [
+            "Privacy focused",
+            "Can run locally",
+            "No cloud required"
+        ],
+        "cons": [
+            "Less powerful",
+            "Setup complexity"
+        ],
+        "launchDate": "2018-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "code-generation"
+        ]
+    },
+    {
+        "id": "49",
+        "name": "Frase",
+        "slug": "frase",
+        "description": "AI content optimization and research for SEO",
+        "longDescription": "Frase helps create and optimize content for search engines using AI research, writing, and optimization tools.",
+        "category": "marketing",
+        "pricing": "paid",
+        "rating": 4.4,
+        "reviewsCount": 2345,
+        "website": "https://frase.io",
+        "logo": "/logos/frase.svg",
+        "features": [
+            "Content briefs",
+            "AI writing",
+            "SERP analysis",
+            "Optimization"
+        ],
+        "pros": [
+            "Research focused",
+            "Comprehensive tool",
+            "Good briefs"
+        ],
+        "cons": [
+            "Learning curve",
+            "Overwhelming for beginners"
+        ],
+        "launchDate": "2016-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "writing-assistant"
+        ]
+    },
+    {
+        "id": "50",
+        "name": "Krisp",
+        "slug": "krisp",
+        "description": "AI noise cancellation for calls and recordings",
+        "longDescription": "Krisp uses AI to remove background noise from calls in real-time, working with any communication app.",
+        "category": "audio",
+        "pricing": "freemium",
+        "rating": 4.6,
+        "reviewsCount": 4567,
+        "website": "https://krisp.ai",
+        "logo": "/logos/krisp.svg",
+        "features": [
+            "Noise cancellation",
+            "Works with any app",
+            "Meeting notes",
+            "Voice clarity"
+        ],
+        "pros": [
+            "Excellent noise removal",
+            "Universal compatibility",
+            "Easy setup"
+        ],
+        "cons": [
+            "Can affect voice quality",
+            "CPU usage"
+        ],
+        "launchDate": "2017-01-01",
+        "isFeatured": false,
+        "isNew": false,
+        "useCases": [
+            "customer-support"
+        ]
+    }
+]
